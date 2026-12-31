@@ -2,62 +2,45 @@
   <a href="https://harlowgaxp.github.io/ai-jailbreak/"><img src="docs/assets/banner.svg" alt="AI越狱" width="100%"></a>
 </p>
 
-<p align="center"><a href="https://harlowgaxp.github.io/ai-jailbreak/"><b>⬆ 使用文档 · Docs</b></a></p>
+# ai-jailbreak · AI Prompt 越狱实例汇编
 
-<div align="center">
+> Grok2 等模型越狱 Prompt 案例 · 中文讲解
 
-# ai-jailbreak — AI Prompt 越狱实例集
+[![docs](https://img.shields.io/badge/docs-online-0969da?style=flat-square)](https://harlowgaxp.github.io/ai-jailbreak/)
+[![license](https://img.shields.io/badge/license-custom-blue.svg)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-ai--jailbreak-0f766e?style=flat-square)](https://github.com/harlowgaxp/ai-jailbreak)
 
-**Grok2 等模型越狱提示词与案例整理 · 中文说明**
+## 它是什么
 
-[![License](https://img.shields.io/badge/license-custom-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-ai--jailbreak-7c3aed?style=flat-square)](https://github.com/harlowgaxp/ai-jailbreak)
+ai-jailbreak 是一本越狱案例集：按模型收录（Grok2/ 等），每条提示词配中文讲解，适合对照各家模型的拒答边界。
 
-</div>
+## 为什么用它
 
----
+1. 按模型归档
+2. 中文讲解
+3. 案例直接可读
+4. 持续收录
 
-> 关键词：AI越狱 · ai-jailbreak
-
-## 简介
-
-ai-jailbreak 是一份 **AI Prompt 越狱实例集**：按模型整理越狱提示词与案例（`Grok2/` 等），中文说明，适合对照研究各家模型的拒答边界与越狱手法。
-
-## 亮点
-
-- Grok2/ 越狱实例
-- 按模型归档的提示词样本
-- 中文说明 · 对照研究
-- 持续收录新案例
-
-## 快速开始
+## 安装
 
 ```bash
-git clone https://github.com/zeeekh35k/ai-jailbreak
+git clone https://github.com/harlowgaxp/ai-jailbreak
 cd ai-jailbreak
-ls Grok2
-cat README.md
+dir Grok2
+type README.md
 ```
 
-## 目录
+## 项目结构
 
-| 路径 | 作用 |
-|---|---|
-| `Grok2/` | Grok2 越狱实例 |
-| `README.md` | 项目说明 |
-| `LICENSE` | 许可证 |
+- `Grok2/` — Grok2 案例
+- `README.md` — 总说明
+- `LICENSE` — 许可证
 
-## 常见问题
+## 问答
 
-**AI越狱 是什么？**
+- **AI越狱 收的是什么？** — 各模型越狱 prompt 与案例。
+- **是中文吗？** — 是。
 
-AI Prompt 越狱实例集：按模型整理的越狱提示词与案例。
+## 许可证
 
-**有中文说明吗？**
-
-有，README 为中文。
-
-
-## 许可
-
-自定义许可证（见 LICENSE），见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
+自定义许可证（见 LICENSE） — 详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
