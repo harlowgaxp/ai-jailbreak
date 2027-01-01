@@ -6,20 +6,23 @@
 
 > Grok2 等模型越狱 Prompt 案例 · 中文讲解
 
-[![docs](https://img.shields.io/badge/docs-online-0969da?style=flat-square)](https://harlowgaxp.github.io/ai-jailbreak/)
-[![license](https://img.shields.io/badge/license-custom-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-ai--jailbreak-0f766e?style=flat-square)](https://github.com/harlowgaxp/ai-jailbreak)
+[![docs-online](https://img.shields.io/badge/docs-online-0f766e?style=flat-square)](https://harlowgaxp.github.io/ai-jailbreak/) [![%E5%AE%9E%E6%B5%8B-Grok2](https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B-Grok2-7c3aed?style=flat-square)](https://github.com/harlowgaxp/ai-jailbreak) [![license-Custom](https://img.shields.io/badge/license-Custom-b45309?style=flat-square)](LICENSE) [![Telegram-YYshentou](https://img.shields.io/badge/Telegram-YYshentou-0ea5e9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/YYshentou) [![Telegram-yyexe](https://img.shields.io/badge/Telegram-yyexe-0ea5e9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/yyexe) [![Discord-yyexee](https://img.shields.io/badge/Discord-yyexee-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com) [![keyword-ai--jailbreak](https://img.shields.io/badge/keyword-ai--jailbreak-a855f7?style=flat-square)](https://github.com/harlowgaxp/ai-jailbreak)
 
-## 它是什么
+## 这是什么
 
-ai-jailbreak 是一本越狱案例集：按模型收录（Grok2/ 等），每条提示词配中文讲解，适合对照各家模型的拒答边界。
+一本「越狱案例集」：按模型收（Grok2/ 等），每条提示词配中文长文讲解，附 PDF 版本，持续更新。
 
-## 为什么用它
+## 功能要点
 
-1. 按模型归档
-2. 中文讲解
-3. 案例直接可读
-4. 持续收录
+1. 按模型归档的越狱案例（Grok2 等）
+2. 中文长文讲解
+3. 附 PDF 版本
+4. 持续更新
+
+## 目录说明
+
+- `Grok2` — Grok2 越狱案例
+- `docs` — 文档
 
 ## 安装
 
@@ -30,12 +33,6 @@ dir Grok2
 type README.md
 ```
 
-## 项目结构
-
-- `Grok2/` — Grok2 案例
-- `README.md` — 总说明
-- `LICENSE` — 许可证
-
 ## 问答
 
 - **AI越狱 收的是什么？** — 各模型越狱 prompt 与案例。
@@ -43,4 +40,4 @@ type README.md
 
 ## 许可证
 
-自定义许可证（见 LICENSE） — 详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
+Custom — 详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
